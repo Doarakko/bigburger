@@ -16,7 +16,7 @@ jobs:
 
       - name: Build
         run: |
-          go install github.com/rakyll/statik@latest
+          go install github.com/rakyll/statik@v0.1.8
           go generate ./...
           go build -o bigburger .
 
